@@ -1,0 +1,19 @@
+os:
+  editPreset: 'nvim-remote'
+  suspend: true
+gui:
+  useHunkModeInDiffView: false
+  expandFocusedSidePanel: true
+  scrollOffMargin: 999
+  showIcons: true
+  spinner:
+    frames:
+      - ⠠
+      - ⣀
+      - ⣄
+      - ⣤
+      - ⣦
+      - ⣶
+      - ⣷
+      - ⣿
+promptToReturnFromSubprocess: false
